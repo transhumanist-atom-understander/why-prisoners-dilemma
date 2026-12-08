@@ -55,6 +55,6 @@ I want my next bot to be based on counterfactuals.
 What if I defect, what if I cooperate, act based on that.
 More like in [the FDT paper](https://arxiv.org/abs/1710.05060), though I don't think you need a theory of logical uncertainty.
 
-That's why I was thinking about robot prisoner's dilemmas at lunch and after work.
+That's why I was thinking about robot prisoner's dilemmas in my spare time.
 Lately I think about it all day because I am unemployed.
 Hire me to simulate organic molecules.
