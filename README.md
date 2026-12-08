@@ -53,12 +53,9 @@ But what is?
 
 I want my next bot to be based on counterfactuals.
 What if I defect, what if I cooperate, act based on that.
+More like in [the FDT paper](https://arxiv.org/abs/1710.05060), though I don't think you need a theory of logical uncertainty.
 
-[The FDT paper](https://arxiv.org/abs/1710.05060) supposed these counterfactuals had to be counterpossibles.
-That is, you had to be able to consider logical contradictions.
+Why do I keep thinking about robot prisoner's dilemmas?
+Because I am unemployed.
+Hire me.
 
-I'm hoping you only have to consider that PA may be inconsistent.
-That's something you can reason about consistently.
-
-But you are working in a nonstandard model where there are proofs of contradictions.
-I'm not sure whether to consider that a counterpossible or not.
