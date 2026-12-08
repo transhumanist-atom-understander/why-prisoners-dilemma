@@ -3,7 +3,7 @@
 Our lawful world affords decision-making through simulation.
 I used to simulate molecules, to prepare a shortlist to suggest to an organic chemist.
 
-In oragnic chemistry, reality matches the computer model down to the atom.
+In organic chemistry, reality matches the computer model down to the atom.
 [Organic synthesis is an example of what Drexler calls "atomically precise manufacturing"](https://web.archive.org/web/20160406111959/http://metamodern.com/2014/04/04/five-kinds-of-nanotechnology/).
 
 It's not just synthesis, but purification, and atom-level characterization of the product.
@@ -22,7 +22,7 @@ Since Newton built his clockwork model of the universe people have wondered how 
 The physical decision problem relies on a lawful world, to compute the consequences of actions.
 But considering ourselves as part of that lawful world seems to undermine decision-making.
 
-If the agent themselves is determinstic, where does the menu of actions come from?
+If the agent themselves is deterministic, where does the menu of actions come from?
 If all the actions but one contradict the physical model, don't they vacuously imply any consequence?
 
 In quantum chemistry I faced no such paradoxes.
@@ -31,7 +31,7 @@ I, the decision-maker, was not in the physical model.
 It's the same reason why interpretations of quantum mechanics don't come up in practice.
 Yes, I'm made of atoms, but there's no description of those atoms in my computer model.
 
-But [as Yudkowsky put it](https://intelligence.org/files/TDT.pdf), we want our theories to be "compatible with a grand-systems view"
+But [as Yudkowsky put it](https://intelligence.org/files/TDT.pdf), we want our theories to be "compatible with a grand-systems view".
 We will not be in the model for pragmatic reasons, but in principle the theory should work if we are.
 
 I prefer to approach this as a question of robot design.
