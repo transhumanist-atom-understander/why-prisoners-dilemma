@@ -32,7 +32,7 @@ It's the same reason why interpretations of quantum mechanics don't come up in p
 Yes, I'm made of atoms, but there's no description of those atoms in my computer model.
 
 But [as Yudkowsky put it](https://intelligence.org/files/TDT.pdf), we want our theories to be "compatible with a grand-systems view"
-They should not require, even in principle, excluding us.
+We will not be in the model for pragmatic reasons, but in principle the theory should work if we are.
 
 I prefer to approach this as a question of robot design.
 A robot is even more predictable, even more modellable, than an organic molecule synthesized by a careful organic chemist.
@@ -55,7 +55,6 @@ I want my next bot to be based on counterfactuals.
 What if I defect, what if I cooperate, act based on that.
 More like in [the FDT paper](https://arxiv.org/abs/1710.05060), though I don't think you need a theory of logical uncertainty.
 
-Why do I keep thinking about robot prisoner's dilemmas?
-Because I am unemployed.
-I still want to simulate organic molecules.
-Hire me.
+That's why I was thinking about robot prisoner's dilemmas at lunch and after work.
+Lately I think about it all day because I am unemployed.
+Hire me to simulate organic molecules.
